@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-label="Световой шлейф">
+<defs><filter id="b" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="16"/></filter></defs>
+<g filter="url(#b)">
+<path d="M60 200 C320 200 420 154 760 70 L760 -28 C420 96 320 206 60 206 Z" fill="#cfe9ff" opacity="1"/>
+<path d="M60 200 C320 200 420 183 760 152 L760 116 C420 162 320 206 60 206 Z" fill="#d4f5dc" opacity="0.95"/>
+<path d="M60 200 C320 200 420 215 760 244 L760 277 C420 235 320 206 60 206 Z" fill="#fff0c2" opacity="0.95"/>
+<path d="M60 200 C320 200 420 247 760 334 L760 434 C420 307 320 206 60 206 Z" fill="#ffd9f2" opacity="1"/>
+</g>
+<path d="M30 203 L300 203" stroke="#c3dae3" stroke-width="1.5"/>
+</svg>

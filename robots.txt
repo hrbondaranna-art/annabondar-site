@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://psychologistonline.site/sitemap.xml
